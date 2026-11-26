@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "667756082570",
+    "project_id": "bookease-da321",
+    "storage_bucket": "bookease-da321.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667756082570:android:074a3ac568ed290efd0473",
+        "android_client_info": {
+          "package_name": "com.example.bookease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrVJpFiNiiojnmdxi8t-2dThQ0LjC38KA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
